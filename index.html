@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universitas Royal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <header>
+        <table>
+            <tr>
+                <td width="1500" class="pipi"><h1 class="cucu">ROYAL DASHBOARD</h1></td>
+                <td><i class="fas fa-search"></i><span class="nav-item"></span></td>
+                <td class="oke"><input type="text" size="30" placeholder="Cari Mahasiswa, Kelas, Aktifitas, dll..."></td>
+            </tr>
+        </table>
+    </header>
+    <!-- list samping-->
+    <div class="container">
+        <nav>
+            <ul>
+                <li><a href=""><i class="fas fa-home"></i><span class="nav-item">Home</span></a></li>
+                <li><a href="#" onclick="namaMahasiswa()"><i class="fas fa-user-graduate"></i><span class="nav-item">Mahasiswa</span></a></li>
+                <li><a href="#" onclick="namaKelas()"><i class="fas fa-chalkboard"></i><span class="nav-item">Kelas</span></a></li>
+                <li><a href="#" onclick="event.preventDefault(); blinkSection('aktifitas')"><i class="fas fa-tasks"></i><span class="nav-item">Aktifitas</span></a></li>
+                <li><a href="#" onclick="event.preventDefault(); blinkSection('statistik')"><i class="fas fa-chart-bar"></i><span class="nav-item">Statistik</span></a></li>
+                <li><a href="#" onclick="event.preventDefault(); blinkSection('dokumen')"><i class="fas fa-file"></i><span class="nav-item">Dokumen</span></a></li>
+                <li><a href="eror.html" class="uhuh"><i class="fas fa-cog"></i><span class="nav-item">Settings</span></a></li>
+                <li><a href="eror.html" class="signout"><i class="fas fa-sign-out-alt"></i><span class="nav-item">Sign Out</span></a></li>
+            </ul>
+        </nav>
+    </div>
+    <main class="main-selamat">
+        <div>
+            <h3 id="mahasiswa">Selamat Datang, Mahasiswa Universitas Royal</h3>
+            <h4 id="kelas">Kelas....</h4>
+            <p>Kamu memiliki statistik, 3 progres kelas, 4 aktifitas selanjutnya dan 3 lampiran </p>
+            <p>dokumen yang ada pada aplikasi ini.</p>
+        </div>
+        <div class="logo-pp"><img src="Asset-Image/WhatsApp Image 2025-11-15 at 11.31.23_9d60e231.jpg" alt=""></div>
+    </main>
+    <aside class="pop" id="statistik">
+        <div>
+            <h3>Statistik Mahasiswa</h3><br>
+            <img src="Asset-Image/Chart.svg" alt="">
+        </div>
+    </aside>
+
+    <section class="section1" > 
+        <h3>Progres Kelas</h3>
+        <div class="box1">
+            <div class="isian"> 
+                <h5>Matakuliah A</h5>
+                <p>78 pendaftar</p>
+            </div>
+            <div class="isian">
+                <h5>Matakuliah B</h5>
+                <p>30 pendaftar</p>
+            </div>
+            <div class="isian">
+                <h5>Matakuliah C</h5>
+                <p>40 pendaftar</p>
+            </div>
+            <div class="isian">
+                <h5>Matakuliah D</h5>
+                <p>10 pendaftar</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section2" id="aktifitas">
+        <h3>Aktifitas Selanjutnya</h3>
+        <div class="box2">
+            <div class="bewan">
+                <h5>Perkuliahan Daring 1</h5>
+                <p>Senin, 25 Januari 2025</p>
+            </div>
+            <div class="bewan">
+                <h5>Perkuliahan Daring 1</h5>
+                <p>Selasa, 25 Februari 2025</p>
+            </div>
+            <div class="bewan">
+                <h5>Perkuliahan Daring 1</h5>
+                <p>Rabu, 25 Maret 2025</p>
+            </div>
+            <div class="bewan">
+                <h5>Perkuliahan Daring 1</h5>
+                <p>Kamis, 25 April 2025</p>
+            </div>
+        </div>
+    </section>
+    <footer class="footeri" id="dokumen">
+        <h4>Lampiran</h4>
+        <div class="box 3">
+            <div class="isilampiran">
+                <p><strong>Lampiran Dokumen 1</strong> - Matakuliah A | Tugas Bersama Perkuliahan Daring | </p>
+                <a href="eror.html">Lihat Dokumen</a>
+            </div>
+            <div class="isilampiran">
+                <p><strong>Lampiran Dokumen 2</strong> - Matakuliah B | Tugas Bersama Perkuliahan Daring | </p>
+                <a href="eror.html">Lihat Dokumen</a>
+            </div>
+            <div class="isilampiran">
+                <p><strong>Lampiran Dokumen 3</strong> - Matakuliah C | Tugas Bersama Perkuliahan Daring | </p>
+                <a href="eror.html">Lihat Dokumen</a>
+            </div>
+        </div>    
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
